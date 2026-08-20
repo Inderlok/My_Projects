@@ -1,4 +1,4 @@
-high=int(input("Enter the higher range : "))
+high=int(input("Enter thjje higher range : "))
 low=int(input("Enter the lower range : "))
 attempt=0
 print(f"Think a number between {low} and {high}......")
